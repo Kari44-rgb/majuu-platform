@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Majuu - Home</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      background-color: #e1dbdb;
+      padding: 10px;
+      text-align: center;
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      color: black;
+    }
+
+    .hero {
+      margin-top: 60px;
+      background-image: url('/public/images/hero.jpg'); /* Replace with your real image path */
+      background-size: cover;
+      background-position: center;
+      height: 400px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 0 0 10px black;
+      font-size: 2em;
+      font-weight: bold;
+    }
+
+    .cta-buttons {
+      text-align: center;
+      margin: 30px 0;
+    }
+
+    .cta-buttons a {
+      display: inline-block;
+      padding: 12px 24px;
+      margin: 10px;
+      background-color: #000;
+      color: white;
+      text-decoration: none;
+      border-radius: 4px;
+    }
+
+    .section {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    h2 {
+      margin-top: 40px;
+    }
+
+    .card-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .card {
+      flex: 1;
+      min-width: 250px;
+      padding: 20px;
+      background-color: #f8f8f8;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="/">Home</a>
+    <a href="/services">Services</a>
+    <a href="/investments">Investments</a>
+    <a href="/list">List a Business</a>
+    <a href="/how-it-works">How It Works</a>
+    <a href="/about">About</a>
+    <a href="/contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  Bringing Home Closer
+</div>
+
+<div class="cta-buttons">
+  <a href="/services">Find Services</a>
+  <a href="/investments">Explore Investments</a>
+</div>
+
+<div class="section">
+  <h2>Featured Services</h2>
+  <div class="card-grid">
+    <div class="card">
+      <h3>Home Renovation</h3>
+      <p>Verified contractor to fix up your family home in Kenya.</p>
+    </div>
+    <div class="card">
+      <h3>Event Catering</h3>
+      <p>Plan a wedding or event with ease — from abroad.</p>
+    </div>
+  </div>
+
+  <h2>Featured Investments</h2>
+  <div class="card-grid">
+    <div class="card">
+      <h3>Greenhouse Farming</h3>
+      <p>Invest in a climate-controlled greenhouse, fully managed.</p>
+    </div>
+    <div class="card">
+      <h3>Rental Units</h3>
+      <p>Verified real estate project in Nairobi with steady returns.</p>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

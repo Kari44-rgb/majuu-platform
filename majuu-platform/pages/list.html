@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>List a Business - Majuu</title>
+</head>
+<body>
+
+<header style="background-color: #e1dbdb; padding: 10px; text-align: center; position: fixed; width: 100%; top: 0;">
+  <nav>
+    <a href="/" style="margin: 0 15px; text-decoration: none; font-weight: bold;">Home</a>
+    <a href="/services" style="margin: 0 15px; text-decoration: none; font-weight: bold;">Services</a>
+    <a href="/investments" style="margin: 0 15px; text-decoration: none; font-weight: bold;">Investments</a>
+    <a href="/list" style="margin: 0 15px; text-decoration: none; font-weight: bold;">List a Business</a>
+    <a href="/how-it-works" style="margin: 0 15px; text-decoration: none; font-weight: bold;">How It Works</a>
+    <a href="/about" style="margin: 0 15px; text-decoration: none; font-weight: bold;">About</a>
+    <a href="/contact" style="margin: 0 15px; text-decoration: none; font-weight: bold;">Contact</a>
+  </nav>
+</header>
+
+<div style="padding-top: 70px; max-width: 800px; margin: 0 auto; text-align: center;">
+  <h1>List Your Business</h1>
+  <p>Want your business to be Majuu Verified? Fill out the application form below to begin the process.</p>
+
+  <form action="/submit-listing" method="post" style="margin-top: 20px;">
+    <input type="text" name="businessName" placeholder="Business Name" required><br><br>
+    <input type="email" name="email" placeholder="Email" required><br><br>
+    <textarea name="description" placeholder="Business Description" required></textarea><br><br>
+    <button type="submit">Submit</button>
+  </form>
+</div>
+
+</body>
+</html>
